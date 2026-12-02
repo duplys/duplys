@@ -6,10 +6,10 @@ I'm a **Principal Engineer for Artificial Intelligence at Bosch Mobility** and a
 
 ## What I work on
 
-- **AI for product development:** generative AI and agentic workflows that help engineers develop software and work with code, logs, documents, and requirements.
-- **AI in vehicles:** architectures and building blocks for bringing AI into automotive products, with a focus on safe application.
+- **AI for product development:** applying AI and agentic workflows that help engineers develop software and work with code, logs, documents, and requirements.
+- **AI in vehicles:** architectures and building blocks for bringing AI into cars, with a focus on interoperability, resource efficiency and safety.
 - **Cybersecurity:** automotive security, applied cryptography, network security, and automated security testing.
-- **Software engineering:** software architecture, testing, CI/CD, and turning research ideas into usable tools.
+- **Software engineering:** new software engineering methods using AI, software architecture, AI for testing and validation, and turning research ideas into usable tools.
 
 ## Writing and teaching
 
